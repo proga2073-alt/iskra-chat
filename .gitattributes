@@ -1,0 +1,8 @@
+* text=auto
+*.js text eol=lf
+*.mjs text eol=lf
+*.sh text eol=lf
+dictionaries/* binary
+*.gz binary
+*.woff2 binary
+data/*.json -diff

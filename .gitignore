@@ -1,0 +1,12 @@
+dist/
+__pycache__/
+*.log
+.env*
+worker/index.js
+.openai/
+.wrangler/
+node_modules/
+*.key
+*.pem
+.DS_Store
+.dev.vars*

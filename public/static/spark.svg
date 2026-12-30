@@ -1,0 +1,25 @@
+<svg viewBox="0 0 220 145" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <defs>
+    <radialGradient id="sun" cx="30%" cy="17%" r="85%">
+      <stop stop-color="#ffb534"/><stop offset=".45" stop-color="#ff8427"/><stop offset=".85" stop-color="#ff592c"/><stop offset="1" stop-color="#f44a21"/>
+    </radialGradient>
+    <linearGradient id="glow" x2="0" y2="1"><stop stop-color="#fff5c7"/><stop offset="1" stop-color="#fff" stop-opacity=".04"/></linearGradient>
+    <radialGradient id="shadow"><stop stop-color="#e5723d" stop-opacity=".22"/><stop offset="1" stop-color="#ffb898" stop-opacity="0"/></radialGradient>
+    <path id="glint" d="M0 -12 Q1.6 -2 9 0 Q1.6 1.5 0 12 Q-2 1.5 -9 0 Q-1.6 -2 0 -12"/>
+  </defs>
+  <ellipse cx="110" cy="134" rx="50" ry="6" fill="url(#shadow)"/>
+  <g transform="rotate(-8,110,66)">
+    <path fill="url(#sun)" d="M101 17 Q109 -3 118 16 L126 34 Q129 39 134 37 L151 31 Q165 27 161 41 L155 57 Q153 62 159 65 L174 73 Q187 81 172 86 L153 91 Q148 93 148 99 L148 111 Q148 124 136 119 L116 109 Q110 106 105 110 L90 121 Q78 130 76 114 L74 98 Q73 93 68 92 L49 89 Q33 86 44 76 L60 63 Q64 60 61 54 L54 39 Q48 26 62 29 L83 36 Q88 38 91 33Z"/>
+    <path d="M98 33 Q108 7 114 21 M65 50 Q53 29 78 40" stroke="url(#glow)" stroke-linecap="round" stroke-width="4.3"/>
+    <g fill="#321e23">
+      <ellipse cx="91.5" cy="65" rx="4.6" ry="8.6"/><ellipse cx="127" cy="65" rx="4.6" ry="8.6"/>
+    </g>
+    <path d="M102 78 Q109.5 87 117 78" stroke="#321e23" stroke-width="3.7" stroke-linecap="round"/>
+    <g fill="#ffb68f" opacity=".82"><ellipse cx="80" cy="77" rx="7.5" ry="4"/><ellipse cx="139" cy="77" rx="7.5" ry="4"/></g>
+  </g>
+  <use href="#glint" transform="translate(33,50) scale(1.05)" fill="#ff8b38"/>
+  <use href="#glint" transform="translate(174,19) scale(.8)" fill="#ffb12f"/>
+  <use href="#glint" transform="translate(190,94) scale(.68)" fill="#ff692e"/>
+  <circle cx="39" cy="108" r="2.6" fill="#ffad3d"/><circle cx="197" cy="61" r="2.8" fill="#ffad3d"/>
+  <path d="m60 14 5 6m8-11 2.5 6" stroke="#ff6a2c" stroke-width="3.3" stroke-linecap="round"/>
+</svg>

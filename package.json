@@ -1,0 +1,14 @@
+{
+  "name": "iskra-chat",
+  "version": "1.11.0",
+  "private": true,
+  "description": "Русскоязычный чат и HTTP API с тремя компактными моделями Искры",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/validate-artifact.mjs",
+    "test": "npm run build && npm run validate && node scripts/check.mjs && node scripts/check-models.mjs",
+    "start": "npm run build && node scripts/serve.mjs"
+  }
+}
